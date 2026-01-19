@@ -1,1 +1,226 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DOM Manipulation</title><script defer="defer" src="/static/js/main.da1d5823.js"></script><link href="/static/css/main.6b2e2dd3.css" rel="stylesheet"></head><body><div id="root"></div></body></html>
+<!DOCTYPE html>
+<html>
+   <head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DOM Manipulation</title>
+<link rel="stylesheet" href="styles.css">
+   </head> 
+   <body>
+      <div class="paragraph">Desserts</div>
+ <div class="container">
+  
+    <div class="items-container">
+       <div class="item1">
+        <div class="img-container">
+          <picture>
+    <source media="(min-width: 1024px)" srcset="images/image-waffle-desktop.jpg">
+    <source media="(min-width: 768px)" srcset="images/image-waffle-tablet.jpg">
+    <img src="images/image-waffle-mobile.jpg" alt="Image description">
+</picture>
+        <button class="btn-1" data-name="Waffle" data-price="6.50"
+         data-image="images/image-waffle-mobile.jpg">
+            <img src="images/icon-add-to-cart.svg" alt=" ">
+            Add to Cart 
+        </button>
+        </div>
+        <div class="item-details">
+            <h3> Waffle</h3>
+            <p> Waffle with Berries</p>
+            <p class="item-price"> $6.50</p>
+        </div>
+       </div>
+           <div class="item2">
+       <div class="img-container">
+           <picture>
+    <source media="(min-width: 1024px)" srcset="images/image-creme-brulee-desktop.jpg">
+    <source media="(min-width: 768px)" srcset="images/image-creme-brulee-tablet.jpg">
+    <img src="images/image-creme-brulee-mobile.jpg" alt="Image description">
+</picture>
+        <button class="btn-1"data-name="Vanilla Bean Creme Brulee" data-price="7.00" data-image="images/image-creme-brulee-mobile.jpg">
+                        <img src="images/icon-add-to-cart.svg" alt=" ">
+            Add to Cart </button>
+       </div>
+        <div class="item-details">
+            <h3> Creme Brulee</h3>
+            <p> Vanilla Bean Creme Brulee</p>
+            <p class="item-price"> $7.00</p>
+        </div>
+       </div>
+     <div class="item3">
+        <div class="img-container">
+                   <picture>
+    <source media="(min-width: 1024px)" srcset="images/image-macaron-desktop.jpg">
+    <source media="(min-width: 768px)" srcset="images/image-macaron-tablet.jpg">
+    <img src="images/image-macaron-mobile.jpg" alt="Image description">
+</picture>
+        <button class="btn-1" data-name="Macaron Mix of Five" data-price="8.00" data-image="images/image-macaron-mobile.jpg">
+                        <img src="images/icon-add-to-cart.svg" alt=" ">
+            Add to Cart
+         </button>
+        </div>
+        <div class="item-details">
+            <h3>Macaron</h3>
+            <p> Macaron Mix of Five</p>
+            <p class="item-price"> $8.00</p>
+        </div>
+       </div>    
+<div class="item4"> 
+       <div class="img-container">
+         <picture>
+    <source media="(min-width: 1024px)" srcset="images/image-tiramisu-desktop.jpg">
+    <source media="(min-width: 768px)" srcset="images/image-tiramisu-tablet.jpg">
+    <img src="images/image-tiramisu-mobile.jpg" alt="Image description">
+</picture>
+  <button class="btn-1"data-name="Classic Tiramisu" data-price="5.50" data-image="images/image-tiramisu-mobile.jpg">
+                <img src="images/icon-add-to-cart.svg" alt=" ">
+                Add to Cart
+             </button>
+       </div>
+               <div class="item-details">
+            <h3 > Tiramisu</h3>
+            <p > Classic Tiramisu</p>
+            <p class="item-price"> $5.50</p>
+        </div>
+    </div>
+    <div class="item5"> 
+       <div class="img-container">
+    <picture>
+    <source media="(min-width: 1024px)" srcset="images/image-baklava-desktop.jpg">
+    <source media="(min-width: 768px)" srcset="images/image-baklava-tablet.jpg">
+    <img src="images/image-baklava-mobile.jpg" alt="Image description">
+</picture>
+  <button class="btn-1" data-name="Pistachio Baklava" data-price="4.00" data-image="images/image-baklava-mobile.jpg">
+                <img src="images/icon-add-to-cart.svg" alt=" ">
+                Add to Cart
+             </button>
+       </div>
+               <div class="item-details">
+            <h3> Baklava</h3>
+            <p> Pistachio Baklava</p>
+            <p class="item-price"> $4.00</p>
+        </div>
+    </div>
+        <div class="item6"> 
+       <div class="img-container">
+  <picture>
+    <source media="(min-width: 1024px)" srcset="images/image-meringue-desktop.jpg">
+    <source media="(min-width: 768px)" srcset="images/image-meringue-tablet.jpg">
+    <img src="images/image-meringue-mobile.jpg" alt="Image description">
+</picture>
+  <button class="btn-1" data-name="Lemon Meringue pie" data-price="5.00" data-image="images/image-meringue-mobile.jpg">
+                <img src="images/icon-add-to-cart.svg" alt=" ">
+                Add to Cart
+             </button>
+       </div>
+               <div class="item-details">
+            <h3> Pie</h3>
+            <p> Lemon Meringue pie</p>
+            <p class="item-price"> $5.00</p>
+        </div>
+    </div>
+      
+            <div class="item7"> 
+       <div class="img-container">
+  <picture>
+    <source media="(min-width: 1024px)" srcset="images/image-cake-desktop.jpg">
+    <source media="(min-width: 768px)" srcset="images/image-cake-tablet.jpg">
+    <img src="images/image-cake-mobile.jpg" alt="Image description">
+</picture>
+  <button class="btn-1" data-name=" Red Velvet Cake" data-price="4.50" data-image="images/image-cake-mobile.jpg">
+                <img src="images/icon-add-to-cart.svg" alt=" ">
+                Add to Cart
+             </button>
+       </div>
+               <div class="item-details">
+            <h3> Cake</h3>
+            <p> Red Velvet Cake</p>
+            <p class="item-price"> $4.50</p>
+        </div>
+        </div>
+        <div class="item8">
+              <div class="img-container">
+  <picture>
+    <source media="(min-width: 1024px)" srcset="images/image-brownie-desktop.jpg">
+    <source media="(min-width: 768px)" srcset="images/image-brownie-tablet.jpg">
+    <img src="images/image-brownie-mobile.jpg" alt="Image description">
+</picture>
+  <button class="btn-1" data-name="Salted Caramel Brownie" data-price="5.50" data-image="images/image-brownie-mobile.jpg">
+                <img src="images/icon-add-to-cart.svg" alt=" ">
+                Add to Cart 
+            </button>
+       </div>
+               <div class="item-details">
+            <h3> Brownie</h3>
+            <p> Salted Caramel Brownie</p>
+            <p class="item-price"> $5.50</p>
+        </div>
+        </div>
+        <div class="item9">
+                         <div class="img-container">
+  <picture>
+    <source media="(min-width: 1024px)" srcset="images/image-panna-cotta-desktop.jpg">
+    <source media="(min-width: 768px)" srcset="images/image-panna-cotta-tablet.jpg">
+    <img src="images/image-panna-cotta-mobile.jpg" alt="Image description">
+</picture>
+  <button class="btn-1" data-name="Vanilla Panna Cotta" data-price="6.50" data-image="images/image-panna-cotta-mobile.jpg">
+                <img src="images/icon-add-to-cart.svg" alt=" ">
+                Add to Cart
+             </button>
+       </div>
+               <div class="item-details">
+            <h3>Panna Cotta</h3>
+            <p> Vanilla Panna Cotta</p>
+            <p class="item-price"> $6.50</p>
+        </div>
+        </div>
+    </div>
+      <div class="cart-container">
+       <h3 >Your Cart (<span id="cart-count">0</span>)</h3>
+<div id="cart-content">
+           <img  class="cart-img"src="images/illustration-empty-cart.svg" alt=" ">
+       <p>Your added items will appear here</p> 
+</div>
+<div class="cart-total">  </div>
+          <div class="carbon-neutral-wrapper">
+  <div class="carbon-neutral">
+    <img class="carbon-image" src="images/icon-carbon-neutral.svg">
+    <h4>This is a <span>carbon-neutral</span> delivery</h4>
+  </div>
+</div>
+
+<div class="confirm-order-wrapper">
+  <button class="confirm-order-btn">Confirm Order</button>
+</div>
+      </div> 
+   
+      </div> 
+       <div class="overlay"></div>
+    
+    <div class="order-confirmation">
+        <div class="confirmation-header">
+            <div class="check-icon">✓</div>
+            <h2>Order Confirmed!</h2>
+            <h5>We hope you enjoy your food!</h5>
+        </div>
+        
+<div class="order-container">
+  <div class="order-details" id="order-details">
+    <!-- Order items will be inserted here -->
+  </div>
+
+  <div class="order-summary">
+    <span class="order-label">Order Total:</span>
+    <span class="order-total">$<span id="order-total">0.00</span></span>
+  </div>
+</div>
+
+      
+        
+        <button class="new-order-btn">Start New Order</button>
+         </div>
+            <script src="App.js"></script>
+   </body>
+   </html>
+
+  
